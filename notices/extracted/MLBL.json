@@ -2,10 +2,10 @@
   "symbol": "MLBL",
   "bank": "Mahalaxmi Bikas Bank Ltd.",
   "sector": "Development Banks",
-  "announcement_id": 67888,
-  "notice_date": "2026-10-17",
-  "effective": "October 18, 2026 (1st Kartik, 2083)",
-  "source_url": "https://merolagani.com/AnnouncementDetail.aspx?id=67888",
+  "announcement_id": 68346,
+  "notice_date": "2026-11-16",
+  "effective": "November 17, 2026 (1st Mangsir, 2083)",
+  "source_url": "https://merolagani.com/AnnouncementDetail.aspx?id=68346",
   "saving_rates": [
     3.75,
     2.75,
@@ -70,10 +70,10 @@
   "notes": [
     "In-person FD rates used (app rates excluded). Dollar and Margin Locker accounts excluded."
   ],
-  "extracted_by": "manual (2026-10-17)",
+  "extracted_by": "manual (2026-12-14)",
   "raw": {
     "bank_name": "Mahalaxmi Bikas Bank Ltd.",
-    "effective_date": "October 18, 2026 (1st Kartik, 2083)",
+    "effective_date": "November 17, 2026 (1st Mangsir, 2083)",
     "rates_unchanged": false,
     "is_partial_amendment": false,
     "saving_rates": [

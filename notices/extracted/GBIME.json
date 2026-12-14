@@ -2,10 +2,10 @@
   "symbol": "GBIME",
   "bank": "Global IME Bank Limited",
   "sector": "Commercial Banks",
-  "announcement_id": 67910,
-  "notice_date": "2026-10-17",
-  "effective": "Kartik 01, 2083 (Oct 18, 2026)",
-  "source_url": "https://merolagani.com/AnnouncementDetail.aspx?id=67910",
+  "announcement_id": 68369,
+  "notice_date": "2026-11-16",
+  "effective": "Mangsir 01, 2083 (Nov 17, 2026)",
+  "source_url": "https://merolagani.com/AnnouncementDetail.aspx?id=68369",
   "saving_rates": [
     2.75,
     2.75,
@@ -68,10 +68,10 @@
   "notes": [
     "Remitters term deposit excluded."
   ],
-  "extracted_by": "manual (2026-10-17)",
+  "extracted_by": "manual (2026-12-14)",
   "raw": {
     "bank_name": "Global IME Bank Limited",
-    "effective_date": "Kartik 01, 2083 (Oct 18, 2026)",
+    "effective_date": "Mangsir 01, 2083 (Nov 17, 2026)",
     "rates_unchanged": false,
     "is_partial_amendment": false,
     "saving_rates": [

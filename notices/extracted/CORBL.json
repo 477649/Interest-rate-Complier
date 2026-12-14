@@ -2,10 +2,10 @@
   "symbol": "CORBL",
   "bank": "Corporate Development Bank Limited",
   "sector": "Development Banks",
-  "announcement_id": 67894,
-  "notice_date": "2026-10-17",
-  "effective": "01 Kartik, 2083 (18th October, 2026)",
-  "source_url": "https://merolagani.com/AnnouncementDetail.aspx?id=67894",
+  "announcement_id": 68352,
+  "notice_date": "2026-11-16",
+  "effective": "01 Mangsir, 2083 (17th November, 2026)",
+  "source_url": "https://merolagani.com/AnnouncementDetail.aspx?id=68352",
   "saving_rates": [
     2.85,
     3.0,
@@ -66,10 +66,10 @@
   "notes": [
     "Recurring/fixed-return schemes excluded. Corporate 3M and 6M rates shown as '-'."
   ],
-  "extracted_by": "manual (2026-10-17)",
+  "extracted_by": "manual (2026-12-14)",
   "raw": {
     "bank_name": "Corporate Development Bank Limited",
-    "effective_date": "01 Kartik, 2083 (18th October, 2026)",
+    "effective_date": "01 Mangsir, 2083 (17th November, 2026)",
     "rates_unchanged": false,
     "is_partial_amendment": false,
     "saving_rates": [

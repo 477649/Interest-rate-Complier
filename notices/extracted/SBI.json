@@ -2,10 +2,10 @@
   "symbol": "SBI",
   "bank": "Nepal SBI Bank Ltd.",
   "sector": "Commercial Banks",
-  "announcement_id": 67897,
-  "notice_date": "2026-10-17",
-  "effective": "18th October 2026 (1st Kartik 2083)",
-  "source_url": "https://merolagani.com/AnnouncementDetail.aspx?id=67897",
+  "announcement_id": 68355,
+  "notice_date": "2026-11-16",
+  "effective": "17th November 2026 (1st Mangsir 2083)",
+  "source_url": "https://merolagani.com/AnnouncementDetail.aspx?id=68355",
   "saving_rates": [
     2.75,
     2.76,
@@ -26,7 +26,7 @@
     "Karmachari/Chhori": 2.8,
     "All other": 2.8
   },
-  "call": "Up to 0.35%",
+  "call": "Up to 0.15%",
   "ind_lt1": 3.0,
   "ind_1y": 3.2,
   "ind_gt1": 4.0,
@@ -56,10 +56,10 @@
   "unchanged": false,
   "partial": false,
   "notes": [],
-  "extracted_by": "manual (2026-10-17)",
+  "extracted_by": "manual (2026-12-14)",
   "raw": {
     "bank_name": "Nepal SBI Bank Ltd.",
-    "effective_date": "18th October 2026 (1st Kartik 2083)",
+    "effective_date": "17th November 2026 (1st Mangsir 2083)",
     "rates_unchanged": false,
     "is_partial_amendment": false,
     "saving_rates": [
@@ -96,7 +96,7 @@
         "rate": 2.8
       }
     ],
-    "call": "Up to 0.35%",
+    "call": "Up to 0.15%",
     "individual_fd": [
       {
         "tenure_text": ">= 3 months and < 6 months",

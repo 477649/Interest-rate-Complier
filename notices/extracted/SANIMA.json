@@ -2,10 +2,10 @@
   "symbol": "SANIMA",
   "bank": "Sanima Bank Limited",
   "sector": "Commercial Banks",
-  "announcement_id": 67898,
-  "notice_date": "2026-10-17",
-  "effective": "Kartik 2083",
-  "source_url": "https://merolagani.com/AnnouncementDetail.aspx?id=67898",
+  "announcement_id": 68356,
+  "notice_date": "2026-11-16",
+  "effective": "Mangsir 2083",
+  "source_url": "https://merolagani.com/AnnouncementDetail.aspx?id=68356",
   "saving_rates": [
     3.8,
     3.8,
@@ -64,10 +64,10 @@
   "notes": [
     "Remittance FD and recurring deposit excluded."
   ],
-  "extracted_by": "manual (2026-10-17)",
+  "extracted_by": "manual (2026-12-14)",
   "raw": {
     "bank_name": "Sanima Bank Limited",
-    "effective_date": "Kartik 2083",
+    "effective_date": "Mangsir 2083",
     "rates_unchanged": false,
     "is_partial_amendment": false,
     "saving_rates": [
@@ -163,15 +163,15 @@
         "rate": 2.85
       },
       {
-        "tenure_text": "Above 3 Years to 5 Years",
+        "tenure_text": "Above 3 Years to 7 Years",
         "from_months": 37,
-        "to_months": 60,
+        "to_months": 84,
         "to_inclusive": true,
         "rate": 3.01
       },
       {
-        "tenure_text": "Above 5 Years",
-        "from_months": 61,
+        "tenure_text": "Above 7 Years",
+        "from_months": 85,
         "to_months": null,
         "to_inclusive": false,
         "rate": 3.51

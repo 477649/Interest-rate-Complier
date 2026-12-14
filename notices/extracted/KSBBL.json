@@ -2,10 +2,10 @@
   "symbol": "KSBBL",
   "bank": "Kamana Sewa Bikas Bank Ltd.",
   "sector": "Development Banks",
-  "announcement_id": 67890,
-  "notice_date": "2026-10-17",
-  "effective": "1st Kartik 2083 (18 Oct 2026)",
-  "source_url": "https://merolagani.com/AnnouncementDetail.aspx?id=67890",
+  "announcement_id": 68348,
+  "notice_date": "2026-11-16",
+  "effective": "1st Mangsir 2083 (17 Nov 2026)",
+  "source_url": "https://merolagani.com/AnnouncementDetail.aspx?id=68348",
   "saving_rates": [
     2.75,
     2.75,
@@ -51,10 +51,10 @@
   "call": "Up to 1.375%",
   "ind_lt1": 2.75,
   "ind_1y": 2.75,
-  "ind_gt1": 4.15,
+  "ind_gt1": 4.06,
   "inst_lt1": "Not specified",
   "inst_1y": 2.75,
-  "inst_gt1": 3.35,
+  "inst_gt1": 3.25,
   "fd_points": {
     "individual": {
       "3M": 2.75,
@@ -63,7 +63,7 @@
       "2Y": 3.0,
       "3Y": 3.15,
       "4Y": 3.15,
-      "5Y+": 4.15
+      "5Y+": 4.06
     },
     "institutional": {
       "3M": "Not specified",
@@ -71,8 +71,8 @@
       "1Y": 2.75,
       "2Y": 2.75,
       "3Y": 2.75,
-      "4Y": 3.35,
-      "5Y+": 3.35
+      "4Y": 3.25,
+      "5Y+": 3.25
     }
   },
   "unchanged": false,
@@ -80,10 +80,10 @@
   "notes": [
     "Timrai Lagi FD schemes excluded from general FD."
   ],
-  "extracted_by": "manual (2026-10-17)",
+  "extracted_by": "manual (2026-12-14)",
   "raw": {
     "bank_name": "Kamana Sewa Bikas Bank Ltd.",
-    "effective_date": "1st Kartik 2083 (18 Oct 2026)",
+    "effective_date": "1st Mangsir 2083 (17 Nov 2026)",
     "rates_unchanged": false,
     "is_partial_amendment": false,
     "saving_rates": [
@@ -213,7 +213,7 @@
         "from_months": 60,
         "to_months": null,
         "to_inclusive": false,
-        "rate": 4.15
+        "rate": 4.06
       }
     ],
     "institutional_fd": [
@@ -236,7 +236,7 @@
         "from_months": 37,
         "to_months": null,
         "to_inclusive": false,
-        "rate": 3.35
+        "rate": 3.25
       }
     ],
     "notes": [

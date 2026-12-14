@@ -2,10 +2,10 @@
   "symbol": "NBL",
   "bank": "Nepal Bank Limited",
   "sector": "Commercial Banks",
-  "announcement_id": 67905,
-  "notice_date": "2026-10-17",
-  "effective": "1st Kartik 2083",
-  "source_url": "https://merolagani.com/AnnouncementDetail.aspx?id=67905",
+  "announcement_id": 68363,
+  "notice_date": "2026-11-16",
+  "effective": "1st Mangsir 2083",
+  "source_url": "https://merolagani.com/AnnouncementDetail.aspx?id=68363",
   "saving_rates": [
     3.75,
     3.75,
@@ -54,10 +54,10 @@
   "notes": [
     "Remittance FD and recurring deposits excluded."
   ],
-  "extracted_by": "manual (2026-10-17)",
+  "extracted_by": "manual (2026-12-14)",
   "raw": {
     "bank_name": "Nepal Bank Limited",
-    "effective_date": "1st Kartik 2083",
+    "effective_date": "1st Mangsir 2083",
     "rates_unchanged": false,
     "is_partial_amendment": false,
     "saving_rates": [

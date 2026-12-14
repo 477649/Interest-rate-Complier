@@ -2,61 +2,61 @@
   "symbol": "NIMB",
   "bank": "Nepal Investment Mega Bank Ltd.",
   "sector": "Commercial Banks",
-  "announcement_id": 67903,
-  "notice_date": "2026-10-17",
-  "effective": "18th October, 2026 (1st Kartik 2083)",
-  "source_url": "https://merolagani.com/AnnouncementDetail.aspx?id=67903",
+  "announcement_id": 68361,
+  "notice_date": "2026-11-16",
+  "effective": "17th November, 2026 (1st Mangsir 2083)",
+  "source_url": "https://merolagani.com/AnnouncementDetail.aspx?id=68361",
   "saving_rates": [
-    2.76,
-    2.76,
-    2.76,
-    2.76,
-    2.76,
-    2.76,
-    2.76,
-    2.76,
-    2.76,
-    2.76,
-    2.76,
-    2.76,
-    2.76,
-    2.76,
-    2.76,
-    2.76,
-    2.76,
-    2.76,
-    2.76,
-    2.76,
-    3.26,
-    3.76,
-    4.76,
-    4.76
+    2.75,
+    2.75,
+    2.75,
+    2.75,
+    2.75,
+    2.75,
+    2.75,
+    2.75,
+    2.75,
+    2.75,
+    2.75,
+    2.75,
+    2.75,
+    2.75,
+    2.75,
+    2.75,
+    2.75,
+    2.75,
+    2.75,
+    2.75,
+    2.75,
+    2.75,
+    3.75,
+    3.75
   ],
   "saving_products": {
-    "Afnai": 2.76,
-    "Keta Keti": 2.76,
-    "Karmachari": 2.76,
-    "EZEE": 2.76,
-    "Surakshya": 2.76,
-    "EZEE Student": 2.76,
-    "Lotus": 2.76,
-    "Savings Bonanza": 2.76,
-    "Branchless": 2.76,
-    "Social Security": 2.76,
-    "Access to Finance": 2.76,
-    "Retirement Fund": 2.76,
-    "Shrijansil Nari": 2.76,
-    "Swabhiman": 2.76,
-    "Triple Benefit Plus": 2.76,
-    "Chhoriko Surakshya": 2.76,
-    "Janasewak": 2.76,
-    "Ek Se Ek": 2.76,
-    "Prabardhak": 2.76,
-    "Shareholder": 2.76,
-    "Professional": 3.26,
-    "Green Future": 3.76,
-    "Prithvi Remittance": 4.76,
-    "Janani Janmabhumi": 4.76
+    "Afnai": 2.75,
+    "Keta Keti": 2.75,
+    "Karmachari": 2.75,
+    "EZEE": 2.75,
+    "Surakshya": 2.75,
+    "EZEE Student": 2.75,
+    "Lotus": 2.75,
+    "Savings Bonanza": 2.75,
+    "Branchless": 2.75,
+    "Social Security": 2.75,
+    "Access to Finance": 2.75,
+    "Retirement Fund": 2.75,
+    "Shrijansil Nari": 2.75,
+    "Swabhiman": 2.75,
+    "Triple Benefit Plus": 2.75,
+    "Chhoriko Surakshya": 2.75,
+    "Janasewak": 2.75,
+    "Ek Se Ek": 2.75,
+    "Prabardhak": 2.75,
+    "Shareholder": 2.75,
+    "Professional": 2.75,
+    "Green Future": 2.75,
+    "Prithvi Remittance": 3.75,
+    "Janani Janmabhumi": 3.75
   },
   "call": "Up to 1.35%",
   "ind_lt1": "Not specified",
@@ -90,108 +90,108 @@
   "notes": [
     "Minimum FD tenure is 1 year, so <1Y not specified. Locker account excluded."
   ],
-  "extracted_by": "manual (2026-10-17)",
+  "extracted_by": "manual (2026-12-14)",
   "raw": {
     "bank_name": "Nepal Investment Mega Bank Ltd.",
-    "effective_date": "18th October, 2026 (1st Kartik 2083)",
+    "effective_date": "17th November, 2026 (1st Mangsir 2083)",
     "rates_unchanged": false,
     "is_partial_amendment": false,
     "saving_rates": [
       {
         "product": "Afnai",
-        "rate": 2.76
+        "rate": 2.75
       },
       {
         "product": "Keta Keti",
-        "rate": 2.76
+        "rate": 2.75
       },
       {
         "product": "Karmachari",
-        "rate": 2.76
+        "rate": 2.75
       },
       {
         "product": "EZEE",
-        "rate": 2.76
+        "rate": 2.75
       },
       {
         "product": "Surakshya",
-        "rate": 2.76
+        "rate": 2.75
       },
       {
         "product": "EZEE Student",
-        "rate": 2.76
+        "rate": 2.75
       },
       {
         "product": "Lotus",
-        "rate": 2.76
+        "rate": 2.75
       },
       {
         "product": "Savings Bonanza",
-        "rate": 2.76
+        "rate": 2.75
       },
       {
         "product": "Branchless",
-        "rate": 2.76
+        "rate": 2.75
       },
       {
         "product": "Social Security",
-        "rate": 2.76
+        "rate": 2.75
       },
       {
         "product": "Access to Finance",
-        "rate": 2.76
+        "rate": 2.75
       },
       {
         "product": "Retirement Fund",
-        "rate": 2.76
+        "rate": 2.75
       },
       {
         "product": "Shrijansil Nari",
-        "rate": 2.76
+        "rate": 2.75
       },
       {
         "product": "Swabhiman",
-        "rate": 2.76
+        "rate": 2.75
       },
       {
         "product": "Triple Benefit Plus",
-        "rate": 2.76
+        "rate": 2.75
       },
       {
         "product": "Chhoriko Surakshya",
-        "rate": 2.76
+        "rate": 2.75
       },
       {
         "product": "Janasewak",
-        "rate": 2.76
+        "rate": 2.75
       },
       {
         "product": "Ek Se Ek",
-        "rate": 2.76
+        "rate": 2.75
       },
       {
         "product": "Prabardhak",
-        "rate": 2.76
+        "rate": 2.75
       },
       {
         "product": "Shareholder",
-        "rate": 2.76
+        "rate": 2.75
       },
       {
         "product": "Professional",
-        "rate": 3.26
+        "rate": 2.75
       },
       {
         "product": "Green Future",
-        "rate": 3.76
+        "rate": 2.75
       },
       {
         "product": "Prithvi Remittance",
-        "rate": 4.76
+        "rate": 3.75
       },
       {
         "product": "Janani Janmabhumi",
-        "rate": 4.76
+        "rate": 3.75
       }
     ],
     "call": "Up to 1.35%",

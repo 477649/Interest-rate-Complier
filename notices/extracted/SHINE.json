@@ -2,10 +2,10 @@
   "symbol": "SHINE",
   "bank": "Shine Resunga Development Bank Ltd.",
   "sector": "Development Banks",
-  "announcement_id": 67859,
-  "notice_date": "2026-10-16",
-  "effective": "2083-07-01 (18th October, 2026)",
-  "source_url": "https://merolagani.com/AnnouncementDetail.aspx?id=67859",
+  "announcement_id": 68341,
+  "notice_date": "2026-11-16",
+  "effective": "2083-08-01 (17th November, 2026)",
+  "source_url": "https://merolagani.com/AnnouncementDetail.aspx?id=68341",
   "saving_rates": [
     2.75,
     2.75,
@@ -84,10 +84,10 @@
   "unchanged": false,
   "partial": false,
   "notes": [],
-  "extracted_by": "manual (2026-10-17)",
+  "extracted_by": "manual (2026-12-14)",
   "raw": {
     "bank_name": "Shine Resunga Development Bank Ltd.",
-    "effective_date": "2083-07-01 (18th October, 2026)",
+    "effective_date": "2083-08-01 (17th November, 2026)",
     "rates_unchanged": false,
     "is_partial_amendment": false,
     "saving_rates": [

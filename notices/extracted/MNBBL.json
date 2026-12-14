@@ -2,10 +2,10 @@
   "symbol": "MNBBL",
   "bank": "Muktinath Bikas Bank Ltd.",
   "sector": "Development Banks",
-  "announcement_id": 67887,
-  "notice_date": "2026-10-17",
-  "effective": "1st Kartik 2083",
-  "source_url": "https://merolagani.com/AnnouncementDetail.aspx?id=67887",
+  "announcement_id": 68345,
+  "notice_date": "2026-11-16",
+  "effective": "1st Mangsir 2083",
+  "source_url": "https://merolagani.com/AnnouncementDetail.aspx?id=68345",
   "saving_rates": [
     2.77,
     2.77,
@@ -21,19 +21,19 @@
   "call": "Up to 0.10%",
   "ind_lt1": 2.75,
   "ind_1y": 2.75,
-  "ind_gt1": 4.15,
+  "ind_gt1": 4.1,
   "inst_lt1": "Not specified",
   "inst_1y": 2.75,
-  "inst_gt1": 3.15,
+  "inst_gt1": 3.1,
   "fd_points": {
     "individual": {
       "3M": 2.75,
       "6M": 2.75,
       "1Y": 2.75,
       "2Y": 3.0,
-      "3Y": 3.5,
-      "4Y": 3.5,
-      "5Y+": 4.15
+      "3Y": 3.25,
+      "4Y": 3.25,
+      "5Y+": 4.1
     },
     "institutional": {
       "3M": "Not specified",
@@ -42,7 +42,7 @@
       "2Y": 2.8,
       "3Y": 3.0,
       "4Y": 3.0,
-      "5Y+": 3.15
+      "5Y+": 3.1
     }
   },
   "unchanged": false,
@@ -50,10 +50,10 @@
   "notes": [
     "Remittance FD column excluded."
   ],
-  "extracted_by": "manual (2026-10-17)",
+  "extracted_by": "manual (2026-12-14)",
   "raw": {
     "bank_name": "Muktinath Bikas Bank Ltd.",
-    "effective_date": "1st Kartik 2083",
+    "effective_date": "1st Mangsir 2083",
     "rates_unchanged": false,
     "is_partial_amendment": false,
     "saving_rates": [
@@ -109,14 +109,14 @@
         "from_months": 36,
         "to_months": 60,
         "to_inclusive": false,
-        "rate": 3.5
+        "rate": 3.25
       },
       {
         "tenure_text": "Above 5 Years to 10 Years",
         "from_months": 60,
         "to_months": 120,
         "to_inclusive": true,
-        "rate": 4.15
+        "rate": 4.1
       }
     ],
     "institutional_fd": [
@@ -146,7 +146,7 @@
         "from_months": 60,
         "to_months": 120,
         "to_inclusive": true,
-        "rate": 3.15
+        "rate": 3.1
       }
     ],
     "notes": [

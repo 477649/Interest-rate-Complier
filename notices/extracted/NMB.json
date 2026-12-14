@@ -2,10 +2,10 @@
   "symbol": "NMB",
   "bank": "NMB Bank Limited",
   "sector": "Commercial Banks",
-  "announcement_id": 67902,
-  "notice_date": "2026-10-17",
-  "effective": "Kartik 1, 2083 (October 18, 2026)",
-  "source_url": "https://merolagani.com/AnnouncementDetail.aspx?id=67902",
+  "announcement_id": 68360,
+  "notice_date": "2026-11-16",
+  "effective": "Mangsir 1, 2083 (November 17, 2026)",
+  "source_url": "https://merolagani.com/AnnouncementDetail.aspx?id=68360",
   "saving_rates": [
     2.75,
     2.75,
@@ -53,10 +53,10 @@
   "call": "Up to 1.375%",
   "ind_lt1": 2.75,
   "ind_1y": 2.75,
-  "ind_gt1": 4.5,
+  "ind_gt1": 4.25,
   "inst_lt1": "Not specified",
   "inst_1y": 2.75,
-  "inst_gt1": 3.5,
+  "inst_gt1": 3.25,
   "fd_points": {
     "individual": {
       "3M": 2.75,
@@ -65,7 +65,7 @@
       "2Y": 2.75,
       "3Y": 3.5,
       "4Y": 3.5,
-      "5Y+": 4.5
+      "5Y+": 4.25
     },
     "institutional": {
       "3M": "Not specified",
@@ -74,7 +74,7 @@
       "2Y": 2.75,
       "3Y": 3.0,
       "4Y": 3.0,
-      "5Y+": 3.5
+      "5Y+": 3.25
     }
   },
   "unchanged": false,
@@ -82,10 +82,10 @@
   "notes": [
     "Janmabhumi remittance FD excluded."
   ],
-  "extracted_by": "manual (2026-10-17)",
+  "extracted_by": "manual (2026-12-14)",
   "raw": {
     "bank_name": "NMB Bank Limited",
-    "effective_date": "Kartik 1, 2083 (October 18, 2026)",
+    "effective_date": "Mangsir 1, 2083 (November 17, 2026)",
     "rates_unchanged": false,
     "is_partial_amendment": false,
     "saving_rates": [
@@ -198,7 +198,7 @@
         "from_months": 60,
         "to_months": null,
         "to_inclusive": false,
-        "rate": 4.5
+        "rate": 4.25
       }
     ],
     "institutional_fd": [
@@ -221,7 +221,7 @@
         "from_months": 60,
         "to_months": null,
         "to_inclusive": false,
-        "rate": 3.5
+        "rate": 3.25
       }
     ],
     "notes": [

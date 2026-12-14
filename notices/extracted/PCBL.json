@@ -2,10 +2,10 @@
   "symbol": "PCBL",
   "bank": "Prime Commercial Bank Ltd.",
   "sector": "Commercial Banks",
-  "announcement_id": 67901,
-  "notice_date": "2026-10-17",
-  "effective": "01st Kartik 2083 (18th October 2026)",
-  "source_url": "https://merolagani.com/AnnouncementDetail.aspx?id=67901",
+  "announcement_id": 68359,
+  "notice_date": "2026-11-16",
+  "effective": "01st Mangsir 2083 (17th November 2026)",
+  "source_url": "https://merolagani.com/AnnouncementDetail.aspx?id=68359",
   "saving_rates": [
     4.02,
     4.02,
@@ -76,10 +76,10 @@
   "notes": [
     "Remittance FD and recurring deposits excluded."
   ],
-  "extracted_by": "manual (2026-10-17)",
+  "extracted_by": "manual (2026-12-14)",
   "raw": {
     "bank_name": "Prime Commercial Bank Ltd.",
-    "effective_date": "01st Kartik 2083 (18th October 2026)",
+    "effective_date": "01st Mangsir 2083 (17th November 2026)",
     "rates_unchanged": false,
     "is_partial_amendment": false,
     "saving_rates": [

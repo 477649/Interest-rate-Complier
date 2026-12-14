@@ -2,10 +2,10 @@
   "symbol": "LSL",
   "bank": "Laxmi Sunrise Bank Limited",
   "sector": "Commercial Banks",
-  "announcement_id": 67908,
-  "notice_date": "2026-10-17",
-  "effective": "18th October, 2026",
-  "source_url": "https://merolagani.com/AnnouncementDetail.aspx?id=67908",
+  "announcement_id": 68366,
+  "notice_date": "2026-11-16",
+  "effective": "17th November, 2026",
+  "source_url": "https://merolagani.com/AnnouncementDetail.aspx?id=68366",
   "saving_rates": [
     2.75,
     2.75,
@@ -21,7 +21,7 @@
   "call": "Negotiable (max 50% of lowest saving rate)",
   "ind_lt1": 2.9,
   "ind_1y": 3.0,
-  "ind_gt1": 4.0,
+  "ind_gt1": 3.75,
   "inst_lt1": 2.75,
   "inst_1y": 2.75,
   "inst_gt1": 3.25,
@@ -33,7 +33,7 @@
       "2Y": 3.5,
       "3Y": 3.5,
       "4Y": 3.5,
-      "5Y+": 4.0
+      "5Y+": 3.75
     },
     "institutional": {
       "3M": "Not specified",
@@ -50,10 +50,10 @@
   "notes": [
     "Personal-Remittance FD excluded."
   ],
-  "extracted_by": "manual (2026-10-17)",
+  "extracted_by": "manual (2026-12-14)",
   "raw": {
     "bank_name": "Laxmi Sunrise Bank Limited",
-    "effective_date": "18th October, 2026",
+    "effective_date": "17th November, 2026",
     "rates_unchanged": false,
     "is_partial_amendment": false,
     "saving_rates": [
@@ -109,7 +109,7 @@
         "from_months": 60,
         "to_months": null,
         "to_inclusive": false,
-        "rate": 4.0
+        "rate": 3.75
       }
     ],
     "institutional_fd": [

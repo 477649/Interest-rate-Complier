@@ -2,10 +2,10 @@
   "symbol": "EBL",
   "bank": "Everest Bank Limited",
   "sector": "Commercial Banks",
-  "announcement_id": 67911,
-  "notice_date": "2026-10-17",
-  "effective": "18th October 2026 (1st Kartik 2083)",
-  "source_url": "https://merolagani.com/AnnouncementDetail.aspx?id=67911",
+  "announcement_id": 68370,
+  "notice_date": "2026-11-16",
+  "effective": "17th November 2026 (1st Mangsir 2083)",
+  "source_url": "https://merolagani.com/AnnouncementDetail.aspx?id=68370",
   "saving_rates": [
     3.75,
     2.75,
@@ -60,10 +60,10 @@
   "unchanged": false,
   "partial": false,
   "notes": [],
-  "extracted_by": "manual (2026-10-17)",
+  "extracted_by": "manual (2026-12-14)",
   "raw": {
     "bank_name": "Everest Bank Limited",
-    "effective_date": "18th October 2026 (1st Kartik 2083)",
+    "effective_date": "17th November 2026 (1st Mangsir 2083)",
     "rates_unchanged": false,
     "is_partial_amendment": false,
     "saving_rates": [

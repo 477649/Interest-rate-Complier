@@ -2,17 +2,11 @@
   "symbol": "SADBL",
   "bank": "Shangri-la Development Bank Ltd.",
   "sector": "Development Banks",
-  "announcement_id": 67853,
-  "notice_date": "2026-10-16",
-  "effective": "Kartik 01, 2083 (October 18, 2026)",
-  "source_url": "https://merolagani.com/AnnouncementDetail.aspx?id=67853",
+  "announcement_id": 68342,
+  "notice_date": "2026-11-16",
+  "effective": "Mangsir 01, 2083 (November 17, 2026)",
+  "source_url": "https://merolagani.com/AnnouncementDetail.aspx?id=68342",
   "saving_rates": [
-    2.75,
-    2.75,
-    2.75,
-    2.75,
-    2.75,
-    2.75,
     2.75,
     2.75,
     2.75,
@@ -38,7 +32,6 @@
     "Staff": 2.75,
     "Normal": 2.75,
     "Bal Bhabishya": 2.75,
-    "Pewa": 2.75,
     "Nari": 2.75,
     "Jestha Nagarik": 2.75,
     "Gurkha": 2.75,
@@ -51,15 +44,10 @@
     "Micro Finance": 2.75,
     "Karmachari Sulav": 2.75,
     "Samajik Surakchya": 2.75,
-    "Sambriddhi": 2.75,
     "Pay roll": 2.75,
     "Naulo": 2.75,
-    "Mero Shangri-la": 2.75,
     "Uchhatam": 2.75,
-    "Swornim Nari": 2.75,
     "Green Saving": 2.75,
-    "Surakshit Bal": 2.75,
-    "Buddha Bhumi": 2.75,
     "Sunaulo Remittance": 3.75
   },
   "call": "Up to 1.37%",
@@ -94,10 +82,10 @@
   "notes": [
     "Recurring account excluded from saving."
   ],
-  "extracted_by": "manual (2026-10-17)",
+  "extracted_by": "manual (2026-12-14)",
   "raw": {
     "bank_name": "Shangri-la Development Bank Ltd.",
-    "effective_date": "Kartik 01, 2083 (October 18, 2026)",
+    "effective_date": "Mangsir 01, 2083 (November 17, 2026)",
     "rates_unchanged": false,
     "is_partial_amendment": false,
     "saving_rates": [
@@ -111,10 +99,6 @@
       },
       {
         "product": "Bal Bhabishya",
-        "rate": 2.75
-      },
-      {
-        "product": "Pewa",
         "rate": 2.75
       },
       {
@@ -166,10 +150,6 @@
         "rate": 2.75
       },
       {
-        "product": "Sambriddhi",
-        "rate": 2.75
-      },
-      {
         "product": "Pay roll",
         "rate": 2.75
       },
@@ -178,27 +158,11 @@
         "rate": 2.75
       },
       {
-        "product": "Mero Shangri-la",
-        "rate": 2.75
-      },
-      {
         "product": "Uchhatam",
         "rate": 2.75
       },
       {
-        "product": "Swornim Nari",
-        "rate": 2.75
-      },
-      {
         "product": "Green Saving",
-        "rate": 2.75
-      },
-      {
-        "product": "Surakshit Bal",
-        "rate": 2.75
-      },
-      {
-        "product": "Buddha Bhumi",
         "rate": 2.75
       },
       {

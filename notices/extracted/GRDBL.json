@@ -2,10 +2,10 @@
   "symbol": "GRDBL",
   "bank": "Green Development Bank Ltd.",
   "sector": "Development Banks",
-  "announcement_id": 67892,
-  "notice_date": "2026-10-17",
-  "effective": "1st Kartik 2083",
-  "source_url": "https://merolagani.com/AnnouncementDetail.aspx?id=67892",
+  "announcement_id": 68350,
+  "notice_date": "2026-11-16",
+  "effective": "1st Mangshir 2083",
+  "source_url": "https://merolagani.com/AnnouncementDetail.aspx?id=68350",
   "saving_rates": [
     2.75,
     2.75,
@@ -18,11 +18,11 @@
     2.75,
     2.75,
     2.75,
-    2.85,
-    2.85,
-    2.85,
-    3.05,
-    4.05
+    2.75,
+    2.75,
+    2.75,
+    2.75,
+    3.75
   ],
   "saving_products": {
     "Normal": 2.75,
@@ -36,37 +36,37 @@
     "Staff": 2.75,
     "Sharedhani": 2.75,
     "Samajik Surakchya": 2.75,
-    "Suraksha": 2.85,
-    "Combo": 2.85,
-    "Pabitra": 2.85,
-    "Samriddhi": 3.05,
-    "Remit": 4.05
+    "Suraksha": 2.75,
+    "Combo": 2.75,
+    "Pabitra": 2.75,
+    "Samriddhi": 2.75,
+    "Remit": 3.75
   },
   "call": "Up to 1.375%",
-  "ind_lt1": 3.05,
-  "ind_1y": 3.55,
-  "ind_gt1": 4.8,
+  "ind_lt1": 2.9,
+  "ind_1y": 3.15,
+  "ind_gt1": 4.5,
   "inst_lt1": 2.75,
-  "inst_1y": 3.0,
-  "inst_gt1": 4.0,
+  "inst_1y": 2.75,
+  "inst_gt1": 3.6,
   "fd_points": {
     "individual": {
       "3M": 2.75,
-      "6M": 3.05,
-      "1Y": 3.55,
-      "2Y": 4.3,
-      "3Y": 4.3,
-      "4Y": 4.8,
-      "5Y+": 4.8
+      "6M": 2.9,
+      "1Y": 3.15,
+      "2Y": 3.9,
+      "3Y": 3.9,
+      "4Y": 4.5,
+      "5Y+": 4.5
     },
     "institutional": {
       "3M": "Not specified",
       "6M": 2.75,
-      "1Y": 3.0,
-      "2Y": 3.5,
-      "3Y": 3.5,
-      "4Y": 4.0,
-      "5Y+": 4.0
+      "1Y": 2.75,
+      "2Y": 3.1,
+      "3Y": 3.1,
+      "4Y": 3.6,
+      "5Y+": 3.6
     }
   },
   "unchanged": false,
@@ -74,10 +74,10 @@
   "notes": [
     "Remittance FD row excluded."
   ],
-  "extracted_by": "manual (2026-10-17)",
+  "extracted_by": "manual (2026-12-14)",
   "raw": {
     "bank_name": "Green Development Bank Ltd.",
-    "effective_date": "1st Kartik 2083",
+    "effective_date": "1st Mangshir 2083",
     "rates_unchanged": false,
     "is_partial_amendment": false,
     "saving_rates": [
@@ -127,23 +127,23 @@
       },
       {
         "product": "Suraksha",
-        "rate": 2.85
+        "rate": 2.75
       },
       {
         "product": "Combo",
-        "rate": 2.85
+        "rate": 2.75
       },
       {
         "product": "Pabitra",
-        "rate": 2.85
+        "rate": 2.75
       },
       {
         "product": "Samriddhi",
-        "rate": 3.05
+        "rate": 2.75
       },
       {
         "product": "Remit",
-        "rate": 4.05
+        "rate": 3.75
       }
     ],
     "call": "Up to 1.375%",
@@ -160,28 +160,28 @@
         "from_months": 6,
         "to_months": 12,
         "to_inclusive": false,
-        "rate": 3.05
+        "rate": 2.9
       },
       {
         "tenure_text": "1 Year to below 2 year",
         "from_months": 12,
         "to_months": 24,
         "to_inclusive": false,
-        "rate": 3.55
+        "rate": 3.15
       },
       {
         "tenure_text": "2 year to below 4 years",
         "from_months": 24,
         "to_months": 48,
         "to_inclusive": false,
-        "rate": 4.3
+        "rate": 3.9
       },
       {
         "tenure_text": "4 year and above",
         "from_months": 48,
         "to_months": null,
         "to_inclusive": false,
-        "rate": 4.8
+        "rate": 4.5
       }
     ],
     "institutional_fd": [
@@ -197,21 +197,21 @@
         "from_months": 12,
         "to_months": 24,
         "to_inclusive": false,
-        "rate": 3.0
+        "rate": 2.75
       },
       {
         "tenure_text": "2 year to below 4 years",
         "from_months": 24,
         "to_months": 48,
         "to_inclusive": false,
-        "rate": 3.5
+        "rate": 3.1
       },
       {
         "tenure_text": "4 year and above",
         "from_months": 48,
         "to_months": null,
         "to_inclusive": false,
-        "rate": 4.0
+        "rate": 3.6
       }
     ],
     "notes": [

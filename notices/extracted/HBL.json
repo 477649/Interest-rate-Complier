@@ -2,19 +2,55 @@
   "symbol": "HBL",
   "bank": "Himalayan Bank Limited",
   "sector": "Commercial Banks",
-  "announcement_id": 67839,
-  "notice_date": "2026-10-16",
-  "effective": "Kartik 01, 2083 (October18, 2026)",
-  "source_url": "https://merolagani.com/AnnouncementDetail.aspx?id=67839",
-  "saving_rates": [],
-  "saving_products": {},
-  "call": "Not specified",
+  "announcement_id": 68368,
+  "notice_date": "2026-11-16",
+  "effective": "Mangsir 01, 2083 (November 17, 2026)",
+  "source_url": "https://merolagani.com/AnnouncementDetail.aspx?id=68368",
+  "saving_rates": [
+    2.76,
+    2.76,
+    2.76,
+    2.76,
+    2.81,
+    2.81,
+    3.01,
+    2.81,
+    4.26,
+    2.76,
+    2.76,
+    3.26,
+    2.81,
+    3.26,
+    3.26,
+    2.76,
+    2.76
+  ],
+  "saving_products": {
+    "LCY Savings - Normal": 2.76,
+    "LCY Savings - Himal": 2.76,
+    "LCY Savings - Bishesh": 2.76,
+    "Social Security": 2.76,
+    "PMS": 2.81,
+    "Premium": 2.81,
+    "Super Premium": 3.01,
+    "Shareholder's": 2.81,
+    "Himal Remit": 4.26,
+    "Family": 2.76,
+    "Mero Pahilo": 2.76,
+    "Special Payroll": 3.26,
+    "HBL Nari": 2.81,
+    "Subidha": 3.26,
+    "Exclusive Privilege": 3.26,
+    "Jeevan Surakchya": 2.76,
+    "Daughter's of Karnali": 2.76
+  },
+  "call": "Up to 1.38%",
   "ind_lt1": "Not specified",
   "ind_1y": "Not specified",
   "ind_gt1": "Not specified",
   "inst_lt1": "Not specified",
   "inst_1y": "Not specified",
-  "inst_gt1": 3.25,
+  "inst_gt1": "Not specified",
   "fd_points": {
     "individual": {
       "3M": "Not specified",
@@ -30,43 +66,97 @@
       "6M": "Not specified",
       "1Y": "Not specified",
       "2Y": "Not specified",
-      "3Y": 2.85,
-      "4Y": 2.85,
-      "5Y+": 2.85
+      "3Y": "Not specified",
+      "4Y": "Not specified",
+      "5Y+": "Not specified"
     }
   },
   "unchanged": false,
   "partial": true,
   "notes": [
-    "Notice revises only institutional LCY fixed deposit; other rates remain unchanged."
+    "Notice revises savings and call rates only; FD rates not published (remain as Kartik 2083), carried forward."
   ],
-  "extracted_by": "manual (2026-10-17)",
+  "extracted_by": "manual (2026-12-14)",
   "raw": {
     "bank_name": "Himalayan Bank Limited",
-    "effective_date": "Kartik 01, 2083 (October18, 2026)",
+    "effective_date": "Mangsir 01, 2083 (November 17, 2026)",
     "rates_unchanged": false,
     "is_partial_amendment": true,
-    "saving_rates": [],
-    "call": "Not specified",
-    "individual_fd": [],
-    "institutional_fd": [
+    "saving_rates": [
       {
-        "tenure_text": "Above 2 Years up to 5 Years",
-        "from_months": 25,
-        "to_months": 60,
-        "to_inclusive": true,
-        "rate": 2.85
+        "product": "LCY Savings - Normal",
+        "rate": 2.76
       },
       {
-        "tenure_text": "Above 5 Years up to 10 Years",
-        "from_months": 61,
-        "to_months": 120,
-        "to_inclusive": true,
-        "rate": 3.25
+        "product": "LCY Savings - Himal",
+        "rate": 2.76
+      },
+      {
+        "product": "LCY Savings - Bishesh",
+        "rate": 2.76
+      },
+      {
+        "product": "Social Security",
+        "rate": 2.76
+      },
+      {
+        "product": "PMS",
+        "rate": 2.81
+      },
+      {
+        "product": "Premium",
+        "rate": 2.81
+      },
+      {
+        "product": "Super Premium",
+        "rate": 3.01
+      },
+      {
+        "product": "Shareholder's",
+        "rate": 2.81
+      },
+      {
+        "product": "Himal Remit",
+        "rate": 4.26
+      },
+      {
+        "product": "Family",
+        "rate": 2.76
+      },
+      {
+        "product": "Mero Pahilo",
+        "rate": 2.76
+      },
+      {
+        "product": "Special Payroll",
+        "rate": 3.26
+      },
+      {
+        "product": "HBL Nari",
+        "rate": 2.81
+      },
+      {
+        "product": "Subidha",
+        "rate": 3.26
+      },
+      {
+        "product": "Exclusive Privilege",
+        "rate": 3.26
+      },
+      {
+        "product": "Jeevan Surakchya",
+        "rate": 2.76
+      },
+      {
+        "product": "Daughter's of Karnali",
+        "rate": 2.76
       }
     ],
+    "call": "Up to 1.38%",
+    "individual_fd": [],
+    "institutional_fd": [],
     "notes": [
-      "Notice revises only institutional LCY fixed deposit; other rates remain unchanged."
+      "Notice revises savings and call rates only; FD rates not published (remain as Kartik 2083), carried forward."
     ],
     "unclear": []
   }

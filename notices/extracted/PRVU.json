@@ -2,10 +2,10 @@
   "symbol": "PRVU",
   "bank": "Prabhu Bank Limited",
   "sector": "Commercial Banks",
-  "announcement_id": 67900,
-  "notice_date": "2026-10-17",
-  "effective": "October 18, 2026 (01 Kartik 2083)",
-  "source_url": "https://merolagani.com/AnnouncementDetail.aspx?id=67900",
+  "announcement_id": 68358,
+  "notice_date": "2026-11-16",
+  "effective": "November 17, 2026 (01 Mangshir 2083)",
+  "source_url": "https://merolagani.com/AnnouncementDetail.aspx?id=68358",
   "saving_rates": [
     4.0,
     4.0,
@@ -76,10 +76,10 @@
   "notes": [
     "Unnati, Hybrid, Recurring and Swarnim FD schemes excluded."
   ],
-  "extracted_by": "manual (2026-10-17)",
+  "extracted_by": "manual (2026-12-14)",
   "raw": {
     "bank_name": "Prabhu Bank Limited",
-    "effective_date": "October 18, 2026 (01 Kartik 2083)",
+    "effective_date": "November 17, 2026 (01 Mangshir 2083)",
     "rates_unchanged": false,
     "is_partial_amendment": false,
     "saving_rates": [

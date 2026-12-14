@@ -2,10 +2,10 @@
   "symbol": "SCB",
   "bank": "Standard Chartered Bank Nepal Limited",
   "sector": "Commercial Banks",
-  "announcement_id": 67895,
-  "notice_date": "2026-10-17",
-  "effective": "18th October 2026",
-  "source_url": "https://merolagani.com/AnnouncementDetail.aspx?id=67895",
+  "announcement_id": 68353,
+  "notice_date": "2026-11-16",
+  "effective": "17th November 2026",
+  "source_url": "https://merolagani.com/AnnouncementDetail.aspx?id=68353",
   "saving_rates": [
     2.75,
     2.75,
@@ -33,7 +33,7 @@
   "call": "Up to 0.15%",
   "ind_lt1": 2.75,
   "ind_1y": 2.75,
-  "ind_gt1": 3.7,
+  "ind_gt1": 3.65,
   "inst_lt1": "Not specified",
   "inst_1y": 2.75,
   "inst_gt1": 2.75,
@@ -62,10 +62,10 @@
   "notes": [
     "Remittance FD excluded."
   ],
-  "extracted_by": "manual (2026-10-17)",
+  "extracted_by": "manual (2026-12-14)",
   "raw": {
     "bank_name": "Standard Chartered Bank Nepal Limited",
-    "effective_date": "18th October 2026",
+    "effective_date": "17th November 2026",
     "rates_unchanged": false,
     "is_partial_amendment": false,
     "saving_rates": [
@@ -124,7 +124,7 @@
         "from_months": 61,
         "to_months": null,
         "to_inclusive": false,
-        "rate": 3.7
+        "rate": 3.65
       }
     ],
     "institutional_fd": [

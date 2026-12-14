@@ -2,10 +2,10 @@
   "symbol": "SINDU",
   "bank": "Sindhu Bikash Bank Ltd.",
   "sector": "Development Banks",
-  "announcement_id": 67860,
-  "notice_date": "2026-10-16",
-  "effective": "2083/07/01",
-  "source_url": "https://merolagani.com/AnnouncementDetail.aspx?id=67860",
+  "announcement_id": 68340,
+  "notice_date": "2026-11-16",
+  "effective": "2083/08/01",
+  "source_url": "https://merolagani.com/AnnouncementDetail.aspx?id=68340",
   "saving_rates": [
     3.8,
     2.75,
@@ -42,8 +42,8 @@
   },
   "call": "Up to 1.37%",
   "ind_lt1": 2.75,
-  "ind_1y": 3.48,
-  "ind_gt1": 4.15,
+  "ind_1y": 3.03,
+  "ind_gt1": 4.06,
   "inst_lt1": 2.75,
   "inst_1y": 2.75,
   "inst_gt1": 2.75,
@@ -51,11 +51,11 @@
     "individual": {
       "3M": 2.75,
       "6M": 2.75,
-      "1Y": 3.48,
-      "2Y": 3.48,
-      "3Y": 3.48,
-      "4Y": 3.48,
-      "5Y+": 4.15
+      "1Y": 3.03,
+      "2Y": 3.03,
+      "3Y": 3.03,
+      "4Y": 3.03,
+      "5Y+": 4.06
     },
     "institutional": {
       "3M": "Not specified",
@@ -72,10 +72,10 @@
   "notes": [
     "Notice in Nepali. Remittance FD and monthly recurring excluded."
   ],
-  "extracted_by": "manual (2026-10-17)",
+  "extracted_by": "manual (2026-12-14)",
   "raw": {
     "bank_name": "Sindhu Bikash Bank Ltd.",
-    "effective_date": "2083/07/01",
+    "effective_date": "2083/08/01",
     "rates_unchanged": false,
     "is_partial_amendment": false,
     "saving_rates": [
@@ -154,14 +154,14 @@
         "from_months": 12,
         "to_months": 60,
         "to_inclusive": false,
-        "rate": 3.48
+        "rate": 3.03
       },
       {
         "tenure_text": "5 years and above",
         "from_months": 60,
         "to_months": null,
         "to_inclusive": false,
-        "rate": 4.15
+        "rate": 4.06
       }
     ],
     "institutional_fd": [

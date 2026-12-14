@@ -2,32 +2,32 @@
   "symbol": "KBL",
   "bank": "Kumari Bank Limited",
   "sector": "Commercial Banks",
-  "announcement_id": 67909,
-  "notice_date": "2026-10-17",
-  "effective": "01 Kartik 2083 (18 October 2026)",
-  "source_url": "https://merolagani.com/AnnouncementDetail.aspx?id=67909",
+  "announcement_id": 68367,
+  "notice_date": "2026-11-16",
+  "effective": "01 Mangsir 2083 (17 November 2026)",
+  "source_url": "https://merolagani.com/AnnouncementDetail.aspx?id=68367",
   "saving_rates": [
-    4.32,
-    2.92,
-    3.92,
-    2.92,
-    3.32,
-    2.92,
-    2.76
+    4.01,
+    2.91,
+    3.91,
+    2.91,
+    3.01,
+    2.91,
+    2.75
   ],
   "saving_products": {
-    "Hereko Herai Remit": 4.32,
-    "Remit IPO": 2.92,
-    "Remit Premium": 3.92,
-    "Chhori": 2.92,
-    "Silver": 3.32,
-    "Green": 2.92,
-    "Other": 2.76
+    "Hereko Herai Remit": 4.01,
+    "Remit IPO": 2.91,
+    "Remit Premium": 3.91,
+    "Chhori": 2.91,
+    "Silver": 3.01,
+    "Green": 2.91,
+    "Other": 2.75
   },
   "call": "Up to 0.81%",
   "ind_lt1": 2.75,
   "ind_1y": 2.75,
-  "ind_gt1": 3.4,
+  "ind_gt1": 3.31,
   "inst_lt1": 2.75,
   "inst_1y": 2.75,
   "inst_gt1": 2.75,
@@ -36,10 +36,10 @@
       "3M": 2.75,
       "6M": 2.75,
       "1Y": 2.75,
-      "2Y": 3.4,
-      "3Y": 3.4,
-      "4Y": 3.4,
-      "5Y+": 3.4
+      "2Y": 3.31,
+      "3Y": 3.31,
+      "4Y": 3.31,
+      "5Y+": 3.31
     },
     "institutional": {
       "3M": "Not specified",
@@ -56,40 +56,40 @@
   "notes": [
     "In-person FD rates used (mobile app rates excluded). Fixed Deposit Plus/Recurring excluded."
   ],
-  "extracted_by": "manual (2026-10-17)",
+  "extracted_by": "manual (2026-12-14)",
   "raw": {
     "bank_name": "Kumari Bank Limited",
-    "effective_date": "01 Kartik 2083 (18 October 2026)",
+    "effective_date": "01 Mangsir 2083 (17 November 2026)",
     "rates_unchanged": false,
     "is_partial_amendment": false,
     "saving_rates": [
       {
         "product": "Hereko Herai Remit",
-        "rate": 4.32
+        "rate": 4.01
       },
       {
         "product": "Remit IPO",
-        "rate": 2.92
+        "rate": 2.91
       },
       {
         "product": "Remit Premium",
-        "rate": 3.92
+        "rate": 3.91
       },
       {
         "product": "Chhori",
-        "rate": 2.92
+        "rate": 2.91
       },
       {
         "product": "Silver",
-        "rate": 3.32
+        "rate": 3.01
       },
       {
         "product": "Green",
-        "rate": 2.92
+        "rate": 2.91
       },
       {
         "product": "Other",
-        "rate": 2.76
+        "rate": 2.75
       }
     ],
     "call": "Up to 0.81%",
@@ -106,7 +106,7 @@
         "from_months": 24,
         "to_months": null,
         "to_inclusive": false,
-        "rate": 3.4
+        "rate": 3.31
       }
     ],
     "institutional_fd": [
