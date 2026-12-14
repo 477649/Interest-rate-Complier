@@ -113,9 +113,10 @@ jobs:
           } >> "$GITHUB_STEP_SUMMARY"
 
       - name: Email the Excel report
-        # Checked every day. Sent once per Nepali month, only when at least 90% of the banks on the
-        # Interest Rate Summary have published their notice for that month. "send_email" on a manual
-        # run sends regardless.
+        # Checked every day at 09:00 Nepal time. Nothing is sent unless a new Nepali month's notices
+        # have come in: the first email goes once at least 24 of the 28 banks on the Interest Rate
+        # Summary have published that month's notice, and a second, complete email goes once all 28
+        # have. Each is sent only once (notices/email_state.json). "send_email" on a manual run sends regardless.
         # Needs secrets SMTP_HOST, SMTP_PORT, SMTP_USERNAME, SMTP_PASSWORD, MAIL_TO (MAIL_CC, MAIL_FROM optional).
         env:
           SMTP_HOST: ${{ secrets.SMTP_HOST }}
@@ -126,7 +127,7 @@ jobs:
           MAIL_CC: ${{ secrets.MAIL_CC }}
           MAIL_FROM: ${{ secrets.MAIL_FROM }}
           FORCE: ${{ inputs.send_email == true && '--force' || '' }}
-        run: python -m merolagani_notices.mailer --report reports/Interest_Rate_Summary.xlsx --min-coverage 0.90 $FORCE
+        run: python -m merolagani_notices.mailer --report reports/Interest_Rate_Summary.xlsx --min-banks 24 $FORCE
 
       - name: Remember the emailed month
         run: |

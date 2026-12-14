@@ -2,11 +2,14 @@
 
     python -m merolagani_notices.mailer --report reports/Interest_Rate_Summary.xlsx
 
-Sends at most two emails per month:
-  1. when at least --min-coverage (default 90%) of report banks have published
-     (this email lists how many notices are still pending), and
-  2. again when 100% of report banks have published (marked as the complete report).
-If coverage goes straight to 100%, only one email is sent.
+Sends at most two emails per month, and only for a month newer than the last one emailed:
+  1. when enough report banks have published the new month's notice: at least --min-banks
+     of them (the workflow uses 24 of the 28 banks on the summary), or, without --min-banks,
+     at least --min-coverage (default 90%) of them. This email lists the notices still pending.
+  2. again when 100% of report banks have published (marked as the complete report), with
+     the latest data.
+If coverage goes straight to 100%, only one email is sent. Days with no new notices send nothing.
+notices/email_state.json remembers the month emailed and whether that email was the complete one.
 
 SMTP settings come from environment variables (GitHub secrets in the workflow):
     SMTP_HOST, SMTP_PORT (587 = STARTTLS, 465 = SSL), SMTP_USERNAME, SMTP_PASSWORD,
@@ -172,6 +175,20 @@ def coverage(history_dir: Path) -> dict:
             "total": len(banks), "missing": [s for s in banks if s not in found]}
 
 
+def enough_published(cov: dict, min_banks: int = 0, min_coverage: float = 0.90) -> bool:
+    """Has the new month reached the first-email threshold?
+
+    With min_banks, at least that many report banks must have published (all of them when the
+    report has fewer banks than that); otherwise the share of report banks must reach min_coverage.
+    """
+    total, found = cov.get("total", 0), cov.get("found", 0)
+    if not total:
+        return False
+    if min_banks > 0:
+        return found >= min(min_banks, total)
+    return found / total >= min_coverage
+
+
 def load_state(path: Path) -> dict:
     try:
         return json.loads(path.read_text(encoding="utf-8"))
@@ -200,6 +217,9 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--min-coverage", type=float, default=0.90,
                    help="send the first email when this share of report banks has a notice for the new month "
                         "(default 0.90); a second email is sent when all banks have published")
+    p.add_argument("--min-banks", type=int, default=0,
+                   help="send the first email when at least this many report banks have published the new "
+                        "month (e.g. 24 of 28); overrides --min-coverage when set")
     p.add_argument("--force", action="store_true", help="send regardless of coverage and previous sends")
     p.add_argument("--dry-run", action="store_true", help="build the email and print it, without sending")
     args = p.parse_args(argv)
@@ -209,8 +229,10 @@ def main(argv: list[str] | None = None) -> int:
     state = load_state(args.state)
     share = cov["found"] / cov["total"] if cov["total"] else 0
     complete = cov["total"] > 0 and cov["found"] == cov["total"]
-    log.info("%s: %d of %d report banks have published (%.0f%%, need %.0f%%).", cov["label"] or "No month",
-             cov["found"], cov["total"], share * 100, args.min_coverage * 100)
+    need = (f"need {min(args.min_banks, cov['total'])} banks" if args.min_banks > 0
+            else f"need {args.min_coverage * 100:.0f}%")
+    log.info("%s: %d of %d report banks have published (%.0f%%, %s).", cov["label"] or "No month",
+             cov["found"], cov["total"], share * 100, need)
     if cov["missing"]:
         log.info("  Still waiting for: %s", ", ".join(cov["missing"]))
 
@@ -219,7 +241,7 @@ def main(argv: list[str] | None = None) -> int:
     complete_update = already_emailed and complete and not emailed_complete(state)
 
     if not args.force and not args.dry_run:
-        if share < args.min_coverage:
+        if not enough_published(cov, args.min_banks, args.min_coverage):
             log.info("Email not sent: waiting for more banks to publish.")
             return 0
         if already_emailed and not complete_update:
