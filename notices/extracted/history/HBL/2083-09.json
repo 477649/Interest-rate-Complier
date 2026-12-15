@@ -1,0 +1,171 @@
+{
+  "symbol": "HBL",
+  "bank": "Himalayan Bank Limited",
+  "sector": "Commercial Banks",
+  "announcement_id": 68895,
+  "notice_date": "2026-12-15",
+  "effective": "Poush 01, 2083 (December 16, 2026)",
+  "source_url": "https://merolagani.com/AnnouncementDetail.aspx?id=68895",
+  "saving_rates": [
+    2.75,
+    2.75,
+    2.75,
+    2.75,
+    2.8,
+    2.8,
+    2.75,
+    2.85,
+    2.8,
+    3.9,
+    2.75,
+    2.75,
+    2.9,
+    2.8,
+    2.9,
+    2.9,
+    2.75,
+    2.75
+  ],
+  "saving_products": {
+    "LCY Savings - Normal": 2.75,
+    "LCY Savings - Himal": 2.75,
+    "LCY Savings - Bishesh": 2.75,
+    "Social Security": 2.75,
+    "PMS": 2.8,
+    "Premium": 2.8,
+    "Plus": 2.75,
+    "Super Premium": 2.85,
+    "Shareholder's": 2.8,
+    "Himal Remit": 3.9,
+    "Family": 2.75,
+    "Mero Pahilo": 2.75,
+    "Special Payroll": 2.9,
+    "HBL Nari": 2.8,
+    "Subidha": 2.9,
+    "Exclusive Privilege": 2.9,
+    "Jeevan Surakchya": 2.75,
+    "Daughter's of Karnali": 2.75
+  },
+  "call": "Up to 1.38%",
+  "ind_lt1": "Not specified",
+  "ind_1y": "Not specified",
+  "ind_gt1": "Not specified",
+  "inst_lt1": "Not specified",
+  "inst_1y": "Not specified",
+  "inst_gt1": "Not specified",
+  "fd_points": {
+    "individual": {
+      "3M": "Not specified",
+      "6M": "Not specified",
+      "1Y": "Not specified",
+      "2Y": "Not specified",
+      "3Y": "Not specified",
+      "4Y": "Not specified",
+      "5Y+": "Not specified"
+    },
+    "institutional": {
+      "3M": "Not specified",
+      "6M": "Not specified",
+      "1Y": "Not specified",
+      "2Y": "Not specified",
+      "3Y": "Not specified",
+      "4Y": "Not specified",
+      "5Y+": "Not specified"
+    }
+  },
+  "unchanged": false,
+  "partial": true,
+  "notes": [
+    "Notice revises savings and call rates only; other rates remain as Mangsir 2083, carried forward."
+  ],
+  "extracted_by": "manual (2026-12-15)",
+  "raw": {
+    "bank_name": "Himalayan Bank Limited",
+    "effective_date": "Poush 01, 2083 (December 16, 2026)",
+    "rates_unchanged": false,
+    "is_partial_amendment": true,
+    "saving_rates": [
+      {
+        "product": "LCY Savings - Normal",
+        "rate": 2.75
+      },
+      {
+        "product": "LCY Savings - Himal",
+        "rate": 2.75
+      },
+      {
+        "product": "LCY Savings - Bishesh",
+        "rate": 2.75
+      },
+      {
+        "product": "Social Security",
+        "rate": 2.75
+      },
+      {
+        "product": "PMS",
+        "rate": 2.8
+      },
+      {
+        "product": "Premium",
+        "rate": 2.8
+      },
+      {
+        "product": "Plus",
+        "rate": 2.75
+      },
+      {
+        "product": "Super Premium",
+        "rate": 2.85
+      },
+      {
+        "product": "Shareholder's",
+        "rate": 2.8
+      },
+      {
+        "product": "Himal Remit",
+        "rate": 3.9
+      },
+      {
+        "product": "Family",
+        "rate": 2.75
+      },
+      {
+        "product": "Mero Pahilo",
+        "rate": 2.75
+      },
+      {
+        "product": "Special Payroll",
+        "rate": 2.9
+      },
+      {
+        "product": "HBL Nari",
+        "rate": 2.8
+      },
+      {
+        "product": "Subidha",
+        "rate": 2.9
+      },
+      {
+        "product": "Exclusive Privilege",
+        "rate": 2.9
+      },
+      {
+        "product": "Jeevan Surakchya",
+        "rate": 2.75
+      },
+      {
+        "product": "Daughter's of Karnali",
+        "rate": 2.75
+      }
+    ],
+    "call": "Up to 1.38%",
+    "individual_fd": [],
+    "institutional_fd": [],
+    "notes": [
+      "Notice revises savings and call rates only; other rates remain as Mangsir 2083, carried forward."
+    ],
+    "unclear": []
+  },
+  "month": "2083-09",
+  "month_label": "Poush 2083"
+}

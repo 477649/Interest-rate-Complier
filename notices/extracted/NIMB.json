@@ -2,10 +2,10 @@
   "symbol": "NIMB",
   "bank": "Nepal Investment Mega Bank Ltd.",
   "sector": "Commercial Banks",
-  "announcement_id": 68361,
-  "notice_date": "2026-11-16",
-  "effective": "17th November, 2026 (1st Mangsir 2083)",
-  "source_url": "https://merolagani.com/AnnouncementDetail.aspx?id=68361",
+  "announcement_id": 68888,
+  "notice_date": "2026-12-15",
+  "effective": "16th December, 2026 (1st Poush 2083)",
+  "source_url": "https://merolagani.com/AnnouncementDetail.aspx?id=68888",
   "saving_rates": [
     2.75,
     2.75,
@@ -90,10 +90,10 @@
   "notes": [
     "Minimum FD tenure is 1 year, so <1Y not specified. Locker account excluded."
   ],
-  "extracted_by": "manual (2026-12-14)",
+  "extracted_by": "manual (2026-12-15)",
   "raw": {
     "bank_name": "Nepal Investment Mega Bank Ltd.",
-    "effective_date": "17th November, 2026 (1st Mangsir 2083)",
+    "effective_date": "16th December, 2026 (1st Poush 2083)",
     "rates_unchanged": false,
     "is_partial_amendment": false,
     "saving_rates": [

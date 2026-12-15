@@ -2,10 +2,10 @@
   "symbol": "LBBL",
   "bank": "Lumbini Bikas Bank Ltd.",
   "sector": "Development Banks",
-  "announcement_id": 68347,
-  "notice_date": "2026-11-16",
-  "effective": "Mangsir 2083",
-  "source_url": "https://merolagani.com/AnnouncementDetail.aspx?id=68347",
+  "announcement_id": 68874,
+  "notice_date": "2026-12-15",
+  "effective": "Poush 2083",
+  "source_url": "https://merolagani.com/AnnouncementDetail.aspx?id=68874",
   "saving_rates": [
     2.75,
     2.75,
@@ -72,10 +72,10 @@
   "notes": [
     "Remittance FD excluded."
   ],
-  "extracted_by": "manual (2026-12-14)",
+  "extracted_by": "manual (2026-12-15)",
   "raw": {
     "bank_name": "Lumbini Bikas Bank Ltd.",
-    "effective_date": "Mangsir 2083",
+    "effective_date": "Poush 2083",
     "rates_unchanged": false,
     "is_partial_amendment": false,
     "saving_rates": [

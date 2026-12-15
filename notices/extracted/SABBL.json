@@ -2,10 +2,10 @@
   "symbol": "SABBL",
   "bank": "Salapa Bikas Bank Limited",
   "sector": "Development Banks",
-  "announcement_id": 68343,
-  "notice_date": "2026-11-16",
-  "effective": "1st Mangsir, 2083",
-  "source_url": "https://merolagani.com/AnnouncementDetail.aspx?id=68343",
+  "announcement_id": 68870,
+  "notice_date": "2026-12-15",
+  "effective": "1st Poush, 2083",
+  "source_url": "https://merolagani.com/AnnouncementDetail.aspx?id=68870",
   "saving_rates": [
     2.75,
     2.75,
@@ -74,10 +74,10 @@
   "unchanged": false,
   "partial": false,
   "notes": [],
-  "extracted_by": "manual (2026-12-14)",
+  "extracted_by": "manual (2026-12-15)",
   "raw": {
     "bank_name": "Salapa Bikas Bank Limited",
-    "effective_date": "1st Mangsir, 2083",
+    "effective_date": "1st Poush, 2083",
     "rates_unchanged": false,
     "is_partial_amendment": false,
     "saving_rates": [

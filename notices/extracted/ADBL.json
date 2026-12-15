@@ -2,10 +2,10 @@
   "symbol": "ADBL",
   "bank": "Agricultural Development Bank Ltd.",
   "sector": "Commercial Banks",
-  "announcement_id": 68372,
-  "notice_date": "2026-11-16",
-  "effective": "Mangsir 01, 2083 (17 November, 2026)",
-  "source_url": "https://merolagani.com/AnnouncementDetail.aspx?id=68372",
+  "announcement_id": 68899,
+  "notice_date": "2026-12-15",
+  "effective": "Poush 01, 2083 (16 December, 2026)",
+  "source_url": "https://merolagani.com/AnnouncementDetail.aspx?id=68899",
   "saving_rates": [
     2.75,
     2.75,
@@ -78,10 +78,10 @@
   "notes": [
     "General FD only; special/remittance FD schemes and USD/EUR/GBP savings excluded."
   ],
-  "extracted_by": "manual (2026-12-14)",
+  "extracted_by": "manual (2026-12-15)",
   "raw": {
     "bank_name": "Agricultural Development Bank Ltd.",
-    "effective_date": "Mangsir 01, 2083 (17 November, 2026)",
+    "effective_date": "Poush 01, 2083 (16 December, 2026)",
     "rates_unchanged": false,
     "is_partial_amendment": false,
     "saving_rates": [

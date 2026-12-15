@@ -2,10 +2,10 @@
   "symbol": "GBBL",
   "bank": "Garima Bikas Bank Limited",
   "sector": "Development Banks",
-  "announcement_id": 68351,
-  "notice_date": "2026-11-16",
-  "effective": "2083.08.01 (November 17, 2026)",
-  "source_url": "https://merolagani.com/AnnouncementDetail.aspx?id=68351",
+  "announcement_id": 68878,
+  "notice_date": "2026-12-15",
+  "effective": "2083.09.01 (December 16, 2026)",
+  "source_url": "https://merolagani.com/AnnouncementDetail.aspx?id=68878",
   "saving_rates": [
     2.75,
     2.75,
@@ -47,7 +47,7 @@
   "call": "Up to 1.38%",
   "ind_lt1": 2.75,
   "ind_1y": 2.75,
-  "ind_gt1": 4.06,
+  "ind_gt1": 4.01,
   "inst_lt1": 2.75,
   "inst_1y": 2.75,
   "inst_gt1": 3.25,
@@ -59,7 +59,7 @@
       "2Y": 3.0,
       "3Y": 3.25,
       "4Y": 3.25,
-      "5Y+": 4.06
+      "5Y+": 4.01
     },
     "institutional": {
       "3M": "Not specified",
@@ -76,10 +76,10 @@
   "notes": [
     "Named FD schemes (Sunaulo Bhabisya, Swornim, Surakshit) and FCY excluded."
   ],
-  "extracted_by": "manual (2026-12-14)",
+  "extracted_by": "manual (2026-12-15)",
   "raw": {
     "bank_name": "Garima Bikas Bank Limited",
-    "effective_date": "2083.08.01 (November 17, 2026)",
+    "effective_date": "2083.09.01 (December 16, 2026)",
     "rates_unchanged": false,
     "is_partial_amendment": false,
     "saving_rates": [
@@ -180,7 +180,7 @@
         "from_months": 60,
         "to_months": null,
         "to_inclusive": false,
-        "rate": 4.06
+        "rate": 4.01
       }
     ],
     "institutional_fd": [

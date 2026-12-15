@@ -1,0 +1,145 @@
+{
+  "symbol": "MNBBL",
+  "bank": "Muktinath Bikas Bank Ltd.",
+  "sector": "Development Banks",
+  "announcement_id": 68872,
+  "notice_date": "2026-12-15",
+  "effective": "1st Poush 2083",
+  "source_url": "https://merolagani.com/AnnouncementDetail.aspx?id=68872",
+  "saving_rates": [
+    2.77,
+    2.77,
+    2.75,
+    3.75
+  ],
+  "saving_products": {
+    "Aashirwad Gold": 2.77,
+    "Aashirwad Platinum": 2.77,
+    "All other": 2.75,
+    "Sambriddhi Remit IPO": 3.75
+  },
+  "call": "Up to 0.10%",
+  "ind_lt1": 2.75,
+  "ind_1y": 2.75,
+  "ind_gt1": 4.01,
+  "inst_lt1": "Not specified",
+  "inst_1y": 2.75,
+  "inst_gt1": 3.01,
+  "fd_points": {
+    "individual": {
+      "3M": 2.75,
+      "6M": 2.75,
+      "1Y": 2.75,
+      "2Y": 2.75,
+      "3Y": 2.8,
+      "4Y": 2.8,
+      "5Y+": 4.01
+    },
+    "institutional": {
+      "3M": "Not specified",
+      "6M": "Not specified",
+      "1Y": 2.75,
+      "2Y": 2.75,
+      "3Y": 2.8,
+      "4Y": 2.8,
+      "5Y+": 3.01
+    }
+  },
+  "unchanged": false,
+  "partial": false,
+  "notes": [
+    "Remittance FD column excluded."
+  ],
+  "extracted_by": "manual (2026-12-15)",
+  "raw": {
+    "bank_name": "Muktinath Bikas Bank Ltd.",
+    "effective_date": "1st Poush 2083",
+    "rates_unchanged": false,
+    "is_partial_amendment": false,
+    "saving_rates": [
+      {
+        "product": "Aashirwad Gold",
+        "rate": 2.77
+      },
+      {
+        "product": "Aashirwad Platinum",
+        "rate": 2.77
+      },
+      {
+        "product": "All other",
+        "rate": 2.75
+      },
+      {
+        "product": "Sambriddhi Remit IPO",
+        "rate": 3.75
+      }
+    ],
+    "call": "Up to 0.10%",
+    "individual_fd": [
+      {
+        "tenure_text": "3 Months",
+        "from_months": 3,
+        "to_months": 6,
+        "to_inclusive": false,
+        "rate": 2.75
+      },
+      {
+        "tenure_text": "6 Months",
+        "from_months": 6,
+        "to_months": 12,
+        "to_inclusive": false,
+        "rate": 2.75
+      },
+      {
+        "tenure_text": "1 to 2 years",
+        "from_months": 12,
+        "to_months": 36,
+        "to_inclusive": false,
+        "rate": 2.75
+      },
+      {
+        "tenure_text": "3 Years, 4 Years and 5 Years",
+        "from_months": 36,
+        "to_months": 60,
+        "to_inclusive": false,
+        "rate": 2.8
+      },
+      {
+        "tenure_text": "Above 5 Years to 10 Years",
+        "from_months": 60,
+        "to_months": 120,
+        "to_inclusive": true,
+        "rate": 4.01
+      }
+    ],
+    "institutional_fd": [
+      {
+        "tenure_text": "1 to 2 years",
+        "from_months": 12,
+        "to_months": 36,
+        "to_inclusive": false,
+        "rate": 2.75
+      },
+      {
+        "tenure_text": "3 Years, 4 Years and 5 Years",
+        "from_months": 36,
+        "to_months": 60,
+        "to_inclusive": false,
+        "rate": 2.8
+      },
+      {
+        "tenure_text": "Above 5 Years to 10 Years",
+        "from_months": 60,
+        "to_months": 120,
+        "to_inclusive": true,
+        "rate": 3.01
+      }
+    ],
+    "notes": [
+      "Remittance FD column excluded."
+    ],
+    "unclear": []
+  },
+  "month": "2083-09",
+  "month_label": "Poush 2083"
+}

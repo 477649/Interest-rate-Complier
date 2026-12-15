@@ -2,10 +2,10 @@
   "symbol": "JBBL",
   "bank": "Jyoti Bikash Bank Ltd.",
   "sector": "Development Banks",
-  "announcement_id": 68349,
-  "notice_date": "2026-11-16",
-  "effective": "2083.08.01 (2026/11/17)",
-  "source_url": "https://merolagani.com/AnnouncementDetail.aspx?id=68349",
+  "announcement_id": 68876,
+  "notice_date": "2026-12-15",
+  "effective": "Poush 01, 2083 (December 16, 2026)",
+  "source_url": "https://merolagani.com/AnnouncementDetail.aspx?id=68876",
   "saving_rates": [
     2.75,
     2.75,
@@ -53,7 +53,7 @@
   "call": "Up to 1.375%",
   "ind_lt1": 2.75,
   "ind_1y": 2.75,
-  "ind_gt1": 4.06,
+  "ind_gt1": 4.01,
   "inst_lt1": 2.75,
   "inst_1y": 2.75,
   "inst_gt1": 2.75,
@@ -65,7 +65,7 @@
       "2Y": 2.75,
       "3Y": 2.75,
       "4Y": 2.75,
-      "5Y+": 4.06
+      "5Y+": 4.01
     },
     "institutional": {
       "3M": "Not specified",
@@ -82,10 +82,10 @@
   "notes": [
     "Jyoti Dui Guna scheme excluded."
   ],
-  "extracted_by": "manual (2026-12-14)",
+  "extracted_by": "manual (2026-12-15)",
   "raw": {
     "bank_name": "Jyoti Bikash Bank Ltd.",
-    "effective_date": "2083.08.01 (2026/11/17)",
+    "effective_date": "Poush 01, 2083 (December 16, 2026)",
     "rates_unchanged": false,
     "is_partial_amendment": false,
     "saving_rates": [
@@ -198,7 +198,7 @@
         "from_months": 60,
         "to_months": null,
         "to_inclusive": false,
-        "rate": 4.06
+        "rate": 4.01
       }
     ],
     "institutional_fd": [

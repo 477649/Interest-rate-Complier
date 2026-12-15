@@ -2,10 +2,10 @@
   "symbol": "CZBIL",
   "bank": "Citizens Bank International Limited",
   "sector": "Commercial Banks",
-  "announcement_id": 68371,
-  "notice_date": "2026-11-16",
-  "effective": "1st Mangsir 2083 (17th November 2026)",
-  "source_url": "https://merolagani.com/AnnouncementDetail.aspx?id=68371",
+  "announcement_id": 68898,
+  "notice_date": "2026-12-15",
+  "effective": "1st Poush 2083 (16th December 2026)",
+  "source_url": "https://merolagani.com/AnnouncementDetail.aspx?id=68898",
   "saving_rates": [
     2.75,
     2.75,
@@ -98,10 +98,10 @@
   "notes": [
     "Ekmusta, remittance, BLB and digital FD schemes excluded."
   ],
-  "extracted_by": "manual (2026-12-14)",
+  "extracted_by": "manual (2026-12-15)",
   "raw": {
     "bank_name": "Citizens Bank International Limited",
-    "effective_date": "1st Mangsir 2083 (17th November 2026)",
+    "effective_date": "1st Poush 2083 (16th December 2026)",
     "rates_unchanged": false,
     "is_partial_amendment": false,
     "saving_rates": [

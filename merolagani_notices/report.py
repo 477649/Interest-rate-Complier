@@ -153,6 +153,7 @@ def build_report(records: list[dict], path: Path, stale: list[str] | None = None
 
     # data rows
     notes_rows = []
+    carried = []  # banks whose current-month rates are carried forward from an earlier notice
     r = 5
     banks = {}
     for symbol, bank_months in store.items():
@@ -197,6 +198,8 @@ def build_report(records: list[dict], path: Path, stale: list[str] | None = None
                 if call_note:
                     notes.append(call_note)
                 if now.get("month") != current:
+                    carried.append(banks[symbol]["bank"])
+                    name_cell.font = Font(italic=True, color="8A94A6")
                     notes.insert(0, f"No new notice for {cur_label}; rates from {months.label(now['month'])}.")
                 notes_rows.append((now, notes))
             r += 1
@@ -224,6 +227,9 @@ def build_report(records: list[dict], path: Path, stale: list[str] | None = None
     footer = ("Changes = current month minus previous month (percentage points): green = increase, "
               "red = decrease, grey = no change, '—' = not comparable. Saving Max = second highest saving "
               "rate, excluding the first highest.")
+    if carried:
+        footer += (f" Banks in grey italics have no {cur_label} notice yet, so their {prev_label} rates "
+                   f"are carried forward: {', '.join(carried)}.")
     if stale:
         footer += f" Newer notices not yet extracted: {', '.join(stale)}."
     ws.cell(row=last + 2, column=1, value=footer).font = Font(italic=True, size=9, color="5A6475")

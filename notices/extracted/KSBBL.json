@@ -2,10 +2,10 @@
   "symbol": "KSBBL",
   "bank": "Kamana Sewa Bikas Bank Ltd.",
   "sector": "Development Banks",
-  "announcement_id": 68348,
-  "notice_date": "2026-11-16",
-  "effective": "1st Mangsir 2083 (17 Nov 2026)",
-  "source_url": "https://merolagani.com/AnnouncementDetail.aspx?id=68348",
+  "announcement_id": 68875,
+  "notice_date": "2026-12-15",
+  "effective": "1st Poush 2083 (16th December 2026)",
+  "source_url": "https://merolagani.com/AnnouncementDetail.aspx?id=68875",
   "saving_rates": [
     2.75,
     2.75,
@@ -61,8 +61,8 @@
       "6M": 2.75,
       "1Y": 2.75,
       "2Y": 3.0,
-      "3Y": 3.15,
-      "4Y": 3.15,
+      "3Y": 3.5,
+      "4Y": 3.5,
       "5Y+": 4.06
     },
     "institutional": {
@@ -80,10 +80,10 @@
   "notes": [
     "Timrai Lagi FD schemes excluded from general FD."
   ],
-  "extracted_by": "manual (2026-12-14)",
+  "extracted_by": "manual (2026-12-15)",
   "raw": {
     "bank_name": "Kamana Sewa Bikas Bank Ltd.",
-    "effective_date": "1st Mangsir 2083 (17 Nov 2026)",
+    "effective_date": "1st Poush 2083 (16th December 2026)",
     "rates_unchanged": false,
     "is_partial_amendment": false,
     "saving_rates": [
@@ -199,14 +199,14 @@
         "from_months": 36,
         "to_months": 48,
         "to_inclusive": false,
-        "rate": 3.15
+        "rate": 3.5
       },
       {
         "tenure_text": "4 years and below 5 years",
         "from_months": 48,
         "to_months": 60,
         "to_inclusive": false,
-        "rate": 3.15
+        "rate": 3.5
       },
       {
         "tenure_text": "5 years and above",

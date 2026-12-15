@@ -2,10 +2,10 @@
   "symbol": "MBL",
   "bank": "Machhapuchchhre Bank Limited",
   "sector": "Commercial Banks",
-  "announcement_id": 68365,
-  "notice_date": "2026-11-16",
-  "effective": "17 November, 2026",
-  "source_url": "https://merolagani.com/AnnouncementDetail.aspx?id=68365",
+  "announcement_id": 68892,
+  "notice_date": "2026-12-15",
+  "effective": "16 December, 2026",
+  "source_url": "https://merolagani.com/AnnouncementDetail.aspx?id=68892",
   "saving_rates": [
     2.75,
     2.75,
@@ -59,7 +59,7 @@
   "call": "Up to 0.25%",
   "ind_lt1": 2.8,
   "ind_1y": 2.8,
-  "ind_gt1": 3.5,
+  "ind_gt1": 3.6,
   "inst_lt1": 2.75,
   "inst_1y": 2.75,
   "inst_gt1": 3.0,
@@ -69,9 +69,9 @@
       "6M": 2.8,
       "1Y": 2.8,
       "2Y": 2.8,
-      "3Y": 3.5,
-      "4Y": 3.5,
-      "5Y+": 3.5
+      "3Y": 3.6,
+      "4Y": 3.6,
+      "5Y+": 3.6
     },
     "institutional": {
       "3M": "Not specified",
@@ -88,10 +88,10 @@
   "notes": [
     "Remittance FD and recurring deposits excluded."
   ],
-  "extracted_by": "manual (2026-12-14)",
+  "extracted_by": "manual (2026-12-15)",
   "raw": {
     "bank_name": "Machhapuchchhre Bank Limited",
-    "effective_date": "17 November, 2026",
+    "effective_date": "16 December, 2026",
     "rates_unchanged": false,
     "is_partial_amendment": false,
     "saving_rates": [
@@ -209,7 +209,7 @@
         "from_months": 36,
         "to_months": null,
         "to_inclusive": false,
-        "rate": 3.5
+        "rate": 3.6
       }
     ],
     "institutional_fd": [

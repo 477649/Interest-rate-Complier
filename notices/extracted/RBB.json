@@ -2,10 +2,10 @@
   "symbol": "RBB",
   "bank": "Rastriya Banijya Bank Limited",
   "sector": "Commercial Banks",
-  "announcement_id": 68357,
-  "notice_date": "2026-11-16",
-  "effective": "2083 Mangsir 01 (17th November 2026)",
-  "source_url": "https://merolagani.com/AnnouncementDetail.aspx?id=68357",
+  "announcement_id": 68884,
+  "notice_date": "2026-12-15",
+  "effective": "2083 Poush 01 (16th December 2026)",
+  "source_url": "https://merolagani.com/AnnouncementDetail.aspx?id=68884",
   "saving_rates": [
     2.75,
     2.8,
@@ -68,7 +68,7 @@
   "ind_gt1": 4.0,
   "inst_lt1": 2.75,
   "inst_1y": 2.75,
-  "inst_gt1": 3.0,
+  "inst_gt1": 2.9,
   "fd_points": {
     "individual": {
       "3M": 2.8,
@@ -94,10 +94,10 @@
   "notes": [
     "Notice in Nepali. General FD used; special, remittance and Akshayakosh FD excluded."
   ],
-  "extracted_by": "manual (2026-12-14)",
+  "extracted_by": "manual (2026-12-15)",
   "raw": {
     "bank_name": "Rastriya Banijya Bank Limited",
-    "effective_date": "2083 Mangsir 01 (17th November 2026)",
+    "effective_date": "2083 Poush 01 (16th December 2026)",
     "rates_unchanged": false,
     "is_partial_amendment": false,
     "saving_rates": [
@@ -271,7 +271,7 @@
         "from_months": 61,
         "to_months": null,
         "to_inclusive": false,
-        "rate": 3.0
+        "rate": 2.9
       }
     ],
     "notes": [
