@@ -2,10 +2,10 @@
   "symbol": "SANIMA",
   "bank": "Sanima Bank Limited",
   "sector": "Commercial Banks",
-  "announcement_id": 68356,
-  "notice_date": "2026-11-16",
-  "effective": "Mangsir 2083",
-  "source_url": "https://merolagani.com/AnnouncementDetail.aspx?id=68356",
+  "announcement_id": 68883,
+  "notice_date": "2026-12-15",
+  "effective": "Poush 2083",
+  "source_url": "https://merolagani.com/AnnouncementDetail.aspx?id=68883",
   "saving_rates": [
     3.8,
     3.8,
@@ -35,7 +35,7 @@
   "call": "Up to 1.375%",
   "ind_lt1": 2.8,
   "ind_1y": 2.8,
-  "ind_gt1": 4.5,
+  "ind_gt1": 4.15,
   "inst_lt1": 2.75,
   "inst_1y": 2.75,
   "inst_gt1": 3.51,
@@ -64,10 +64,10 @@
   "notes": [
     "Remittance FD and recurring deposit excluded."
   ],
-  "extracted_by": "manual (2026-12-14)",
+  "extracted_by": "manual (2026-12-15)",
   "raw": {
     "bank_name": "Sanima Bank Limited",
-    "effective_date": "Mangsir 2083",
+    "effective_date": "Poush 2083",
     "rates_unchanged": false,
     "is_partial_amendment": false,
     "saving_rates": [
@@ -144,7 +144,7 @@
         "from_months": 61,
         "to_months": null,
         "to_inclusive": false,
-        "rate": 4.5
+        "rate": 4.15
       }
     ],
     "institutional_fd": [

@@ -1,0 +1,128 @@
+{
+  "symbol": "KBL",
+  "bank": "Kumari Bank Limited",
+  "sector": "Commercial Banks",
+  "announcement_id": 68894,
+  "notice_date": "2026-12-15",
+  "effective": "01 Poush 2083 (16 December 2026)",
+  "source_url": "https://merolagani.com/AnnouncementDetail.aspx?id=68894",
+  "saving_rates": [
+    4.01,
+    2.91,
+    3.91,
+    2.91,
+    3.01,
+    2.91,
+    2.75
+  ],
+  "saving_products": {
+    "Hereko Herai Remit": 4.01,
+    "Remit IPO": 2.91,
+    "Remit Premium": 3.91,
+    "Chhori": 2.91,
+    "Silver": 3.01,
+    "Green": 2.91,
+    "Other": 2.75
+  },
+  "call": "Up to 0.81%",
+  "ind_lt1": 2.75,
+  "ind_1y": 2.75,
+  "ind_gt1": 3.27,
+  "inst_lt1": 2.75,
+  "inst_1y": 2.75,
+  "inst_gt1": 2.75,
+  "fd_points": {
+    "individual": {
+      "3M": 2.75,
+      "6M": 2.75,
+      "1Y": 2.75,
+      "2Y": 3.27,
+      "3Y": 3.27,
+      "4Y": 3.27,
+      "5Y+": 3.27
+    },
+    "institutional": {
+      "3M": "Not specified",
+      "6M": 2.75,
+      "1Y": 2.75,
+      "2Y": 2.75,
+      "3Y": 2.75,
+      "4Y": 2.75,
+      "5Y+": 2.75
+    }
+  },
+  "unchanged": false,
+  "partial": false,
+  "notes": [
+    "In-person FD rates used (mobile app rates excluded). Fixed Deposit Plus/Recurring excluded."
+  ],
+  "extracted_by": "manual (2026-12-15)",
+  "raw": {
+    "bank_name": "Kumari Bank Limited",
+    "effective_date": "01 Poush 2083 (16 December 2026)",
+    "rates_unchanged": false,
+    "is_partial_amendment": false,
+    "saving_rates": [
+      {
+        "product": "Hereko Herai Remit",
+        "rate": 4.01
+      },
+      {
+        "product": "Remit IPO",
+        "rate": 2.91
+      },
+      {
+        "product": "Remit Premium",
+        "rate": 3.91
+      },
+      {
+        "product": "Chhori",
+        "rate": 2.91
+      },
+      {
+        "product": "Silver",
+        "rate": 3.01
+      },
+      {
+        "product": "Green",
+        "rate": 2.91
+      },
+      {
+        "product": "Other",
+        "rate": 2.75
+      }
+    ],
+    "call": "Up to 0.81%",
+    "individual_fd": [
+      {
+        "tenure_text": "3 Months to below 2 Years",
+        "from_months": 3,
+        "to_months": 24,
+        "to_inclusive": false,
+        "rate": 2.75
+      },
+      {
+        "tenure_text": "2 Years and above",
+        "from_months": 24,
+        "to_months": null,
+        "to_inclusive": false,
+        "rate": 3.27
+      }
+    ],
+    "institutional_fd": [
+      {
+        "tenure_text": "6 Months and Above",
+        "from_months": 6,
+        "to_months": null,
+        "to_inclusive": false,
+        "rate": 2.75
+      }
+    ],
+    "notes": [
+      "In-person FD rates used (mobile app rates excluded). Fixed Deposit Plus/Recurring excluded."
+    ],
+    "unclear": []
+  },
+  "month": "2083-09",
+  "month_label": "Poush 2083"
+}

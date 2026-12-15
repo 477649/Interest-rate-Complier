@@ -2,10 +2,10 @@
   "symbol": "KBL",
   "bank": "Kumari Bank Limited",
   "sector": "Commercial Banks",
-  "announcement_id": 68367,
-  "notice_date": "2026-11-16",
-  "effective": "01 Mangsir 2083 (17 November 2026)",
-  "source_url": "https://merolagani.com/AnnouncementDetail.aspx?id=68367",
+  "announcement_id": 68894,
+  "notice_date": "2026-12-15",
+  "effective": "01 Poush 2083 (16 December 2026)",
+  "source_url": "https://merolagani.com/AnnouncementDetail.aspx?id=68894",
   "saving_rates": [
     4.01,
     2.91,
@@ -27,7 +27,7 @@
   "call": "Up to 0.81%",
   "ind_lt1": 2.75,
   "ind_1y": 2.75,
-  "ind_gt1": 3.31,
+  "ind_gt1": 3.27,
   "inst_lt1": 2.75,
   "inst_1y": 2.75,
   "inst_gt1": 2.75,
@@ -36,10 +36,10 @@
       "3M": 2.75,
       "6M": 2.75,
       "1Y": 2.75,
-      "2Y": 3.31,
-      "3Y": 3.31,
-      "4Y": 3.31,
-      "5Y+": 3.31
+      "2Y": 3.27,
+      "3Y": 3.27,
+      "4Y": 3.27,
+      "5Y+": 3.27
     },
     "institutional": {
       "3M": "Not specified",
@@ -56,10 +56,10 @@
   "notes": [
     "In-person FD rates used (mobile app rates excluded). Fixed Deposit Plus/Recurring excluded."
   ],
-  "extracted_by": "manual (2026-12-14)",
+  "extracted_by": "manual (2026-12-15)",
   "raw": {
     "bank_name": "Kumari Bank Limited",
-    "effective_date": "01 Mangsir 2083 (17 November 2026)",
+    "effective_date": "01 Poush 2083 (16 December 2026)",
     "rates_unchanged": false,
     "is_partial_amendment": false,
     "saving_rates": [
@@ -106,7 +106,7 @@
         "from_months": 24,
         "to_months": null,
         "to_inclusive": false,
-        "rate": 3.31
+        "rate": 3.27
       }
     ],
     "institutional_fd": [
