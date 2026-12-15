@@ -1,9 +1,8 @@
 {
-  "last_emailed_month": "2083-08",
-  "month_label": "Mangsir 2083",
-  "emailed_at": "2026-12-14 (not emailed: skipped on request)",
-  "banks_published": "28/28",
-  "complete": true,
-  "forced": false,
-  "skipped": true
+  "last_emailed_month": "2083-09",
+  "month_label": "Poush 2083",
+  "emailed_at": "2026-12-15 05:47 UTC",
+  "banks_published": "26/28",
+  "complete": false,
+  "forced": false
 }
