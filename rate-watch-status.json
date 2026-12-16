@@ -1,0 +1,8 @@
+{
+  "2083-09": {
+    "month_label": "Poush 2083",
+    "send_24": "done 2026-12-15 05:47 UTC (26 of 28 banks)",
+    "send_28": "cancelled by user 2026-12-16; do not merge Poush 2083 work into main",
+    "notes": "Kamana asked for no further Poush 2083 email. Keep Poush updates on this branch only."
+  }
+}
